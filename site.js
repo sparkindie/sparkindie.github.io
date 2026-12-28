@@ -1,5 +1,5 @@
 /* ------------------------------------------------------------------
-   PUT YOUR REAL LINKS HERE, between the quotes. Empty ones do nothing.
+   PUT YOUR REAL LINKS HERE, between the quotes. Buttons with an empty link are hidden.
 ------------------------------------------------------------------- */
 const LINKS = {
   facebook: "",
@@ -48,7 +48,7 @@ $$(".letters").forEach(h => {
 $$("[data-link]").forEach(a => {
   const url = LINKS[a.dataset.link];
   if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener"; }
-  else a.addEventListener("click", () => replay(a, "nope", 400));
+  else a.closest("li").remove();
 });
 if ($("#year")) $("#year").textContent = new Date().getFullYear();
 
