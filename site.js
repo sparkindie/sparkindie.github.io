@@ -3,7 +3,7 @@
 ------------------------------------------------------------------- */
 const LINKS = {
   facebook: "",
-  instagram: "",
+  instagram: "https://www.instagram.com/spark.indie",
   twitter: "",
 };
 
