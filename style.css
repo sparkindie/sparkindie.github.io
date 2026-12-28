@@ -176,9 +176,9 @@ svg.clip{width:100%}
 .leaf,.heart{position:absolute;z-index:3;pointer-events:none}
 
 /* dots */
-.dots{position:fixed;z-index:15;left:50%;bottom:calc(var(--u)*7.4);transform:translateX(-50%);display:flex;gap:calc(var(--u)*1.1)}
-.dots a{display:grid;place-items:center;width:calc(var(--u)*2.9);min-width:32px;aspect-ratio:1}
-.dots a:before{content:"";width:42%;aspect-ratio:1;border:3px solid var(--ink);transition:.4s var(--pop)}
+.dots{position:fixed;z-index:15;left:50%;bottom:calc(var(--u)*9.4);transform:translateX(-50%);display:flex;gap:calc(var(--u)*.5)}
+.dots a{display:grid;place-items:center;width:calc(var(--u)*2.4);min-width:30px;aspect-ratio:1}
+.dots a:before{content:"";width:34%;aspect-ratio:1;border:2px solid var(--ink);transition:.4s var(--pop)}
 .dots a:hover:before{rotate:45deg}
 .dots a[aria-current]:before{rotate:45deg;background:var(--red);scale:1.1}
 
